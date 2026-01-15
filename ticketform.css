@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('imar clg.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px);   /* blur level */
+    z-index: -1;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container{
+      max-width:80%;
+    margin: auto;
+    padding: 34px;
+}
+ .border{
+    width:80%;
+    height:60px;
+    background-color: black;
+    color:white;
+    text-align: center;
+    margin: 15px auto ;
+    border-radius: 5px;
+ }
+
+ @media (max-width:768px) {
+    .border{
+  height: 120px;
+    }
+}
+
+form{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+input ,textarea{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 80%;
+    margin: 11px auto ;
+    padding: 9px;
+    font-size: 16px;
+    border: 2px solid black;
+    border-radius: 6px;
+    outline: none;
+}
+.btn{
+    width:70px;
+    color: white;
+    background-color: purple;
+    padding: 7px 8px;
+       margin: 15px auto;
+    border: 2px solid white;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.bgpic {
+     width: 100%;
+    position:absolute;
+
+    z-index: -1;
+    opacity: 0.6;
+}
